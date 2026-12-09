@@ -39,8 +39,8 @@ dependencies {
 
     annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-common:$rootProject.mixinsquared_version")
     compileOnly("com.github.bawnorton.mixinsquared:mixinsquared-common:$rootProject.mixinsquared_version")
-    implementation("com.github.bawnorton.mixinsquared:mixinsquared-forge:$rootProject.mixinsquared_version")
-    include("com.github.bawnorton.mixinsquared:mixinsquared-forge:$rootProject.mixinsquared_version")
+    implementation("com.github.bawnorton.mixinsquared:mixinsquared-neoforge:$rootProject.mixinsquared_version")
+    include("com.github.bawnorton.mixinsquared:mixinsquared-neoforge:$rootProject.mixinsquared_version")
 }
 
 processResources {
