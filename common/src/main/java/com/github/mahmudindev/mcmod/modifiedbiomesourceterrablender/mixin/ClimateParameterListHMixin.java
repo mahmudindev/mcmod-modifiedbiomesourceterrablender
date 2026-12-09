@@ -21,8 +21,7 @@ import java.util.function.Consumer;
 
 @Mixin(value = Climate.ParameterList.class, priority = 1500)
 public abstract class ClimateParameterListHMixin<T> implements IClimateParameterList<T> {
-    @Unique
-    private BiomeSource biomeSource;
+    @Unique private BiomeSource biomeSource;
 
     @TargetHandler(
             mixin = "terrablender.mixin.MixinParameterList",
